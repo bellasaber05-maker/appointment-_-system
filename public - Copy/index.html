@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Appointment - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">Smart Appointment</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <a href="appointment.html">Book</a>
+      <a href="myAppointments.html">My Appointments</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="page page--home container">
+    <h1 class="page-title">Welcome to Smart Appointment System</h1>
+    <p class="lead">Book, manage, and track your appointments easily!</p>
+
+    <div class="card">
+      <h2>Quick Actions</h2>
+      <div class="grid grid-2">
+        <div>
+          <h3>Book Now</h3>
+          <button class="btn" onclick="window.location.href='appointment.html'">Book Appointment</button>
+        </div>
+        <div>
+          <h3>View My Appointments</h3>
+          <button class="btn btn-ghost" onclick="window.location.href='myAppointments.html'">My Appointments</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    &copy; <span id="year"></span> Smart Appointment
+  </footer>
+
+  <script>
+    document.getElementById("year").innerText = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
